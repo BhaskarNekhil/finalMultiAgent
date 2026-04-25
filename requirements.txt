@@ -1,0 +1,33 @@
+# ─── Server & API ─────────────────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.0.0
+httpx>=0.27.0
+openai>=1.30.0
+
+# ─── ML / Training stack ──────────────────────────────────────────────────────
+torch>=2.2.0
+transformers>=4.45.0
+tokenizers>=0.19.0
+accelerate>=0.30.0
+datasets>=2.19.0
+
+# TRL — GRPO + SFT trainers
+trl>=0.9.0
+
+# PEFT — LoRA fine-tuning
+peft>=0.11.0
+
+# Qwen tokenizer extra
+tiktoken>=0.7.0
+
+# ─── Optional: vLLM for fast inference ────────────────────────────────────────
+# vllm>=0.4.0  # Uncomment if running on A100/H100
+
+# ─── Optional: experiment tracking ───────────────────────────────────────────
+# wandb>=0.16.0
+# tensorboard>=2.16.0
+
+# ─── Utilities ────────────────────────────────────────────────────────────────
+numpy>=1.26.0
+tqdm>=4.66.0
